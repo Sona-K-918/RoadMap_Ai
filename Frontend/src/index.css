@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --green-primary: #22C55E;
+    --green-secondary: #16A34A;
+    --bg-base: #08120C;
+    --bg-card: #101A14;
+    --border-green: rgba(34, 197, 94, 0.15);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  * {
+    border-color: var(--border-green);
+  }
+
+  body {
+    background-color: #08120C;
+    color: #f0fdf4;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+::selection {
+  background: rgba(34, 197, 94, 0.3);
+  color: #f0fdf4;
+}
+
+/* ─── Custom Scrollbar ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 197, 94, 0.2);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 197, 94, 0.45);
+}
+
+/* ─── Animated Blobs ─── */
+@keyframes blob-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(40px, -30px) scale(1.08); }
+  66%       { transform: translate(-30px, 20px) scale(0.94); }
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.18;
+  animation: blob-drift 14s ease-in-out infinite;
+  pointer-events: none;
+}
+.blob-1 { animation-delay: 0s; }
+.blob-2 { animation-delay: -4s; }
+.blob-3 { animation-delay: -8s; }
+
+/* ─── Gradient text ─── */
+.gradient-text {
+  background: linear-gradient(135deg, #22C55E 0%, #86EFAC 50%, #22C55E 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer-text 4s linear infinite;
+}
+
+@keyframes shimmer-text {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+/* ─── Glow effects ─── */
+.glow-green {
+  box-shadow: 0 0 40px rgba(34, 197, 94, 0.25), 0 0 80px rgba(34, 197, 94, 0.1);
+}
+.glow-green-sm {
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+}
+.text-glow {
+  text-shadow: 0 0 30px rgba(34, 197, 94, 0.5);
+}
+
+/* ─── Glass card ─── */
+.glass-card {
+  background: rgba(16, 26, 20, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(34, 197, 94, 0.15);
+}
+
+/* ─── Animated border ─── */
+.border-animated {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.border-animated::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(from 0deg, transparent 0%, #22C55E 20%, transparent 40%);
+  animation: spin-border 4s linear infinite;
+  z-index: -1;
+}
+@keyframes spin-border {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── Progress ring ─── */
+.progress-ring-circle {
+  transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: 50% 50%;
+  transform: rotate(-90deg);
+}
+
+/* ─── Floating animation ─── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+.float-anim { animation: float 4s ease-in-out infinite; }
+
+/* ─── Pulse glow ─── */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.3); }
+  50%       { box-shadow: 0 0 50px rgba(34, 197, 94, 0.6), 0 0 80px rgba(34, 197, 94, 0.2); }
+}
+.pulse-glow { animation: pulse-glow 2.5s ease-in-out infinite; }
+
+/* ─── Timeline connector ─── */
+.timeline-line {
+  background: linear-gradient(to bottom, #22C55E, rgba(34,197,94,0.1));
+}
+
+/* ─── Upload zone ─── */
+@keyframes dash-anim {
+  to { stroke-dashoffset: -100; }
+}
+.upload-zone {
+  background: radial-gradient(ellipse at center, rgba(34,197,94,0.05) 0%, transparent 70%);
+  transition: all 0.3s ease;
+}
+.upload-zone:hover, .upload-zone.drag-active {
+  background: radial-gradient(ellipse at center, rgba(34,197,94,0.12) 0%, transparent 70%);
+  border-color: rgba(34, 197, 94, 0.5) !important;
+}
+
+/* ─── Scan line animation ─── */
+@keyframes scan {
+  0%   { transform: translateY(0%); opacity: 0.8; }
+  100% { transform: translateY(400%); opacity: 0; }
+}
+.scan-line {
+  animation: scan 2s linear infinite;
+}
+
+/* ─── Node pulse ─── */
+@keyframes node-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%       { transform: scale(1.3); opacity: 0.7; }
+}
+.node-pulse { animation: node-pulse 2s ease-in-out infinite; }
+
+/* ─── Skeleton shimmer ─── */
+@keyframes skeleton-wave {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg,
+    rgba(34,197,94,0.04) 0%,
+    rgba(34,197,94,0.1) 50%,
+    rgba(34,197,94,0.04) 100%);
+  background-size: 800px 100%;
+  animation: skeleton-wave 1.8s linear infinite;
+  border-radius: 8px;
+}
+
+/* ─── Typewriter cursor ─── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+.cursor-blink { animation: blink 1s step-end infinite; }
+
+/* ─── Pill tag ─── */
+.skill-pill {
+  transition: all 0.2s ease;
+}
+.skill-pill:hover {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: rgba(34, 197, 94, 0.5);
+  color: #22C55E;
+  transform: translateY(-1px);
+}
+
+/* ─── Nav active dot ─── */
+.nav-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #22C55E;
+  box-shadow: 0 0 8px #22C55E;
+}
+
+/* ─── Gradient borders ─── */
+.gradient-border {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(#101A14, #101A14) padding-box,
+    linear-gradient(135deg, rgba(34,197,94,0.4), rgba(34,197,94,0.05), rgba(34,197,94,0.3)) border-box;
+}

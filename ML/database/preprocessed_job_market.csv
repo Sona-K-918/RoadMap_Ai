@@ -1,0 +1,251 @@
+job_title,company,location,job_type,category,salary_min,salary_max,experience_required,publication_date,skills,education_level,company_size,benefits,category_encoded
+Engineering Manager,DataInc,"San Francisco, CA",5,11,151082,291345,4.0,11/27/2025,"AWS, Agile, Machine Learning, Kubernetes, MongoDB, Ruby",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Engineering Manager,EnterpriseHub,"New York, NY",5,11,156891,280075,3.0,11/27/2025,"Java, Agile, Git, SQL, Ruby, Go",4,0,"Dental, Vision, Annual Bonus",11
+Engineering Manager,StartupXYZ,"Seattle, WA",4,11,152134,280310,4.0,11/27/2025,"AWS, Python, Kubernetes, Git",0,1,"Stock Options, Remote Work Stipend",11
+Lead Engineer,WebDynamics,"Seattle, WA",2,11,151918,253988,7.0,11/27/2025,"Agile, Git, Docker, REST APIs, TypeScript",4,1,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,DigitalWorks,"San Francisco, CA",2,11,148141,252584,9.0,11/27/2025,"Agile, Ruby, Docker, Git, JavaScript",2,1,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,WebDynamics,"Seattle, WA",4,11,147870,248059,8.0,11/27/2025,"CI/CD, Python, Kubernetes, JavaScript, SQL, Docker, Machine Learning",2,2,"Stock Options, Remote Work Stipend",11
+Senior Data Scientist,WebDynamics,"Seattle, WA",4,11,149467,244158,11.0,11/27/2025,"Machine Learning, TypeScript, Node.js, Docker, Python, REST APIs, CI/CD",0,4,"Health Insurance, 401(k), Unlimited PTO",11
+Lead Engineer,AI Solutions,"San Francisco, CA",0,11,133652,258933,11.0,11/27/2025,"Java, Python, Machine Learning",0,3,"Health Insurance, 401(k), Unlimited PTO",11
+Lead Engineer,AI Solutions,"New York, NY",2,11,138787,242901,5.0,11/27/2025,"TypeScript, Kubernetes, AWS, JavaScript, Go",0,2,"Health Insurance, 401(k), Unlimited PTO",11
+Project Manager,DataInc,"New York, NY",2,11,133004,237154,2.0,11/27/2025,"TypeScript, Java, JavaScript, Kubernetes, Go",2,3,"Stock Options, Remote Work Stipend",11
+Product Manager,EnterpriseHub,"San Francisco, CA",0,11,134354,233476,4.0,11/27/2025,"Machine Learning, MongoDB, Python, REST APIs, AWS, React, Node.js",3,4,"Dental, Vision, Annual Bonus",11
+Product Manager,EnterpriseHub,"London, UK",4,11,133776,232759,5.0,11/27/2025,"JavaScript, Machine Learning, Kubernetes, TensorFlow",5,1,"Health Insurance, 401(k), Unlimited PTO",11
+Project Manager,TechCorp,"New York, NY",5,11,124814,235012,4.0,11/27/2025,"Java, CI/CD, TypeScript",5,4,"Health Insurance, 401(k), Unlimited PTO",11
+Product Manager,EnterpriseHub,"Seattle, WA",4,11,130136,228915,4.0,11/27/2025,"AWS, React, Docker, Java, Kubernetes",4,3,"Stock Options, Remote Work Stipend",11
+Engineering Manager,DigitalWorks,"Denver, CO",4,11,124285,232235,3.0,11/27/2025,"AWS, Machine Learning, SQL, Go, TypeScript",0,4,"Stock Options, Remote Work Stipend",11
+Engineering Manager,AI Solutions,"Boston, MA",4,11,112849,233748,2.0,11/27/2025,"AWS, Go, Machine Learning, Git, Ruby",1,3,"Dental, Vision, Annual Bonus",11
+Engineering Manager,DataInc,"Chicago, IL",5,11,112205,224750,3.0,11/27/2025,"Go, SQL, AWS, Java, React",4,1,"Dental, Vision, Annual Bonus",11
+Engineering Manager,CloudSystems,"Atlanta, GA",0,11,125001,210672,3.0,11/27/2025,"Docker, Agile, TensorFlow, AWS, Python, CI/CD",5,4,"Health Insurance, 401(k), Unlimited PTO",11
+Technical Lead,WebDynamics,"San Francisco, CA",0,11,125359,209806,11.0,11/27/2025,"Node.js, Agile, Java",2,2,"Stock Options, Remote Work Stipend",11
+Engineering Manager,EnterpriseHub,"Denver, CO",5,11,116663,216465,2.0,11/27/2025,"React, REST APIs, Java, Docker, TypeScript, Machine Learning",3,2,"Dental, Vision, Annual Bonus",11
+Engineering Manager,DataInc,"Austin, TX",5,11,111856,214647,3.0,11/27/2025,"TensorFlow, CI/CD, Python, TypeScript, Java, Go, SQL",0,1,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,DigitalWorks,"Denver, CO",2,11,115867,203905,9.0,11/27/2025,"Docker, MongoDB, REST APIs, Go, Python, Git",0,0,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,EnterpriseHub,"Boston, MA",0,11,119378,199930,9.0,11/27/2025,"Python, TypeScript, Node.js, TensorFlow",2,3,"Stock Options, Remote Work Stipend",11
+Senior Data Scientist,CloudSystems,"Denver, CO",2,11,119028,200044,6.0,11/27/2025,"Ruby, React, Node.js",2,4,"Health Insurance, 401(k), Unlimited PTO",11
+Lead Engineer,TechCorp,"Berlin, Germany",4,11,114184,204087,9.0,11/27/2025,"JavaScript, Java, MongoDB",1,3,"Dental, Vision, Annual Bonus",11
+Senior Data Scientist,CloudSystems,"Chicago, IL",0,11,118237,197803,5.0,11/27/2025,"SQL, Kubernetes, React, Machine Learning, Python, Agile, Java",1,0,"Stock Options, Remote Work Stipend",11
+Lead Engineer,DigitalWorks,"Boston, MA",0,11,115759,199751,12.0,11/27/2025,"Git, AWS, JavaScript, Machine Learning, Python, CI/CD",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Technical Lead,DigitalWorks,"New York, NY",4,11,108456,206849,11.0,11/27/2025,"TypeScript, Python, Machine Learning, JavaScript, React",2,1,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Data Scientist,EnterpriseHub,Remote,0,11,115733,197147,11.0,11/27/2025,"Git, Java, CI/CD, REST APIs, Python, Kubernetes, Go",1,2,"Dental, Vision, Annual Bonus",11
+Lead Engineer,WebDynamics,"Atlanta, GA",4,11,114256,197781,6.0,11/27/2025,"JavaScript, CI/CD, Java, REST APIs, Docker",3,4,"Stock Options, Remote Work Stipend",11
+Lead Engineer,DataInc,"Denver, CO",5,11,118910,191852,9.0,11/27/2025,"Machine Learning, Node.js, CI/CD",5,3,"Dental, Vision, Annual Bonus",11
+Data Scientist,CodeFactory,"New York, NY",2,11,113649,196060,2.0,11/27/2025,"REST APIs, CI/CD, Python",5,0,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,EnterpriseHub,"Toronto, Canada",0,11,111951,197281,5.0,11/27/2025,"AWS, CI/CD, REST APIs, Machine Learning, MongoDB, Agile, React",1,4,"Stock Options, Remote Work Stipend",11
+Senior Data Scientist,InnovateLab,"Toronto, Canada",5,11,118274,189378,8.0,11/27/2025,"Machine Learning, Node.js, Go, React, Git, REST APIs, CI/CD",2,2,"Stock Options, Remote Work Stipend",11
+Senior Software Engineer,CodeFactory,"Atlanta, GA",2,11,116897,190586,9.0,11/27/2025,"Kubernetes, Go, JavaScript, MongoDB, Node.js, Machine Learning",2,3,"Dental, Vision, Annual Bonus",11
+Senior Software Engineer,CodeFactory,"Boston, MA",2,11,106078,200220,12.0,11/27/2025,"MongoDB, TypeScript, Java",5,3,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,TechCorp,"Atlanta, GA",2,11,106043,199399,9.0,11/27/2025,"Java, Agile, CI/CD, JavaScript, AWS",3,1,"Stock Options, Remote Work Stipend",11
+Senior Software Engineer,CloudSystems,"Austin, TX",5,11,105471,199090,6.0,11/27/2025,"TypeScript, Node.js, TensorFlow, Go, REST APIs, React, Python",2,3,"Stock Options, Remote Work Stipend",11
+Senior Software Engineer,InnovateLab,"Austin, TX",0,11,107776,195509,5.0,11/27/2025,"CI/CD, Git, JavaScript",1,0,"Health Insurance, 401(k), Unlimited PTO",11
+Technical Lead,CloudSystems,"Seattle, WA",4,11,107434,194992,12.0,11/27/2025,"Kubernetes, SQL, REST APIs, TensorFlow, MongoDB",5,1,"Dental, Vision, Annual Bonus",11
+Lead Engineer,DataInc,"Atlanta, GA",0,11,103724,197589,7.0,11/27/2025,"MongoDB, AWS, Python, Machine Learning, Kubernetes, JavaScript",3,4,"Health Insurance, 401(k), Unlimited PTO",11
+Product Manager,WebDynamics,"Denver, CO",5,11,107618,193038,5.0,11/27/2025,"SQL, TensorFlow, MongoDB, REST APIs, Docker, Node.js",2,0,"Health Insurance, 401(k), Unlimited PTO",11
+Technical Lead,DigitalWorks,"Seattle, WA",4,11,109758,190478,7.0,11/27/2025,"SQL, TensorFlow, Node.js, Git, AWS",5,2,"Health Insurance, 401(k), Unlimited PTO",11
+Frontend Developer,DataInc,"New York, NY",4,11,107507,192555,2.0,11/27/2025,"TypeScript, JavaScript, SQL, Machine Learning, Docker",3,4,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Android Engineer,Bolt Technology,"Berlin, Berlin, Germany",6,12,110000,190000,4.0,1764193513,Unknown,5,2,"Dental, Vision, Annual Bonus",12
+Staff Data Platform Engineer (f/m/d),Apaleo,"Munich, Bavaria, Germany",6,12,110000,190000,4.0,1764229514,Unknown,4,0,"Stock Options, Remote Work Stipend",12
+Senior Solutions Architect,Automat-it,Berlin,2,7,110000,190000,2.0,1764225730,Unknown,5,2,"Dental, Vision, Annual Bonus",7
+Product Manager,DataInc,"Chicago, IL",0,11,105801,193211,3.0,11/27/2025,"Java, Ruby, Agile, AWS",5,1,"Stock Options, Remote Work Stipend",11
+Solutions Architect,EnterpriseHub,"London, UK",5,11,109002,189999,4.0,11/27/2025,"AWS, Go, JavaScript, Docker, Machine Learning",3,4,"Dental, Vision, Annual Bonus",11
+Software Engineer,DataInc,"San Francisco, CA",4,11,104788,193973,5.0,11/27/2025,"AWS, TypeScript, MongoDB, React, Ruby, SQL, CI/CD",0,2,"Health Insurance, 401(k), Unlimited PTO",11
+Backend Developer,InnovateLab,"San Francisco, CA",0,11,103684,194848,2.0,11/27/2025,"Kubernetes, Docker, Java, TensorFlow, Python, SQL, Git",0,0,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,CodeFactory,"Boston, MA",2,11,102659,195385,5.0,11/27/2025,"React, REST APIs, CI/CD, Java, SQL, AWS",5,2,"Dental, Vision, Annual Bonus",11
+QA Engineer,DataInc,"New York, NY",5,11,111455,186282,4.0,11/27/2025,"JavaScript, React, Git, Docker, AWS, Ruby, TypeScript",4,2,"Stock Options, Remote Work Stipend",11
+Project Manager,CodeFactory,"Austin, TX",2,11,103468,194130,2.0,11/27/2025,"TypeScript, Git, JavaScript, React, Kubernetes, AWS, Node.js",1,4,"Stock Options, Remote Work Stipend",11
+Product Manager,InnovateLab,"Chicago, IL",5,11,106148,190939,4.0,11/27/2025,"JavaScript, Go, CI/CD, Machine Learning",4,2,"Dental, Vision, Annual Bonus",11
+Backend Developer,CodeFactory,"London, UK",5,11,111149,185900,4.0,11/27/2025,"Java, Docker, AWS, Go, Git, TypeScript, Node.js",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Senior Software Engineer,TechCorp,"Denver, CO",4,11,104733,192020,8.0,11/27/2025,"Machine Learning, Docker, Java, Agile, React, SQL",3,1,"Stock Options, Remote Work Stipend",11
+Project Manager,DigitalWorks,"Denver, CO",2,11,109605,185719,2.0,11/27/2025,"JavaScript, Go, Ruby, Git, TensorFlow, REST APIs",5,4,"Stock Options, Remote Work Stipend",11
+Project Manager,CodeFactory,Remote,4,11,106406,188827,4.0,11/27/2025,"Agile, SQL, TensorFlow, Machine Learning",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Software Engineer,EnterpriseHub,"San Francisco, CA",5,11,113693,181173,2.0,11/27/2025,"Node.js, TensorFlow, CI/CD, REST APIs",5,4,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,WebDynamics,"New York, NY",0,11,103982,190665,5.0,11/27/2025,"CI/CD, Go, REST APIs, TypeScript, Node.js",0,0,"Dental, Vision, Annual Bonus",11
+Project Manager,CloudSystems,Remote,2,11,99351,194988,2.0,11/27/2025,"Machine Learning, AWS, Kubernetes, Docker, SQL, Ruby",0,2,"Dental, Vision, Annual Bonus",11
+Senior Data Scientist,DataInc,"Atlanta, GA",2,11,110033,184236,9.0,11/27/2025,"JavaScript, Git, SQL, Kubernetes",0,1,"Dental, Vision, Annual Bonus",11
+DevOps Engineer,DigitalWorks,"San Francisco, CA",5,11,112214,181264,3.0,11/27/2025,"Python, REST APIs, Go, Java",4,0,"Stock Options, Remote Work Stipend",11
+Frontend Developer,TechCorp,"New York, NY",5,11,97145,196212,3.0,11/27/2025,"Java, Ruby, Node.js",4,3,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,DataInc,"New York, NY",5,11,106755,186095,2.0,11/27/2025,"Agile, REST APIs, AWS, Git, Machine Learning, CI/CD",5,1,"Health Insurance, 401(k), Unlimited PTO",11
+Backend Developer,StartupXYZ,"London, UK",5,11,103022,188756,4.0,11/27/2025,"Java, REST APIs, Python, JavaScript",4,3,"Stock Options, Remote Work Stipend",11
+Data Scientist,DataInc,"Seattle, WA",2,11,104474,187248,3.0,11/27/2025,"AWS, SQL, Agile, Ruby, Git, JavaScript",5,3,"Health Insurance, 401(k), Unlimited PTO",11
+DevOps Engineer,DigitalWorks,"San Francisco, CA",4,11,103733,186360,3.0,11/27/2025,"Ruby, MongoDB, JavaScript, CI/CD, Machine Learning, REST APIs, Git",0,4,"Stock Options, Remote Work Stipend",11
+Product Manager,InnovateLab,"Atlanta, GA",5,11,108664,181419,5.0,11/27/2025,"Python, AWS, Java, Machine Learning, Go, Docker",3,4,"Dental, Vision, Annual Bonus",11
+Project Manager,CloudSystems,Remote,0,11,109337,180013,4.0,11/27/2025,"Machine Learning, JavaScript, Kubernetes",1,4,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,TechCorp,"New York, NY",2,11,107485,181694,4.0,11/27/2025,"Ruby, AWS, SQL, TensorFlow",2,1,"Stock Options, Remote Work Stipend",11
+Solutions Architect,InnovateLab,"New York, NY",5,11,106239,182583,5.0,11/27/2025,"JavaScript, Agile, Kubernetes, React",3,0,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,TechCorp,"San Francisco, CA",2,11,112535,176131,2.0,11/27/2025,"TypeScript, Kubernetes, Go, Git, SQL, Node.js, TensorFlow",5,3,"Dental, Vision, Annual Bonus",11
+Software Engineer,DataInc,"San Francisco, CA",0,11,105618,182763,2.0,11/27/2025,"Ruby, REST APIs, AWS, CI/CD, TypeScript, Agile, JavaScript",1,3,"Dental, Vision, Annual Bonus",11
+Frontend Developer,WebDynamics,"New York, NY",5,11,109745,178290,4.0,11/27/2025,"Go, MongoDB, CI/CD, Machine Learning, Agile, Java",1,1,"Stock Options, Remote Work Stipend",11
+Security Engineer,EnterpriseHub,"London, UK",0,11,100122,187098,5.0,11/27/2025,"Node.js, TensorFlow, TypeScript, SQL",4,0,"Stock Options, Remote Work Stipend",11
+Lead Engineer,EnterpriseHub,"Austin, TX",0,11,102627,184145,10.0,11/27/2025,"Agile, Machine Learning, Python, React",4,1,"Stock Options, Remote Work Stipend",11
+Product Manager,StartupXYZ,"Austin, TX",4,11,102940,181529,4.0,11/27/2025,"AWS, MongoDB, TypeScript",4,0,"Dental, Vision, Annual Bonus",11
+Project Manager,InnovateLab,"Toronto, Canada",5,11,100562,183103,5.0,11/27/2025,"JavaScript, REST APIs, Machine Learning, React",3,3,"Dental, Vision, Annual Bonus",11
+Software Engineer,DigitalWorks,"London, UK",2,11,96309,187356,3.0,11/27/2025,"Node.js, Machine Learning, SQL, Docker, Go",0,3,"Dental, Vision, Annual Bonus",11
+Solutions Architect,DataInc,"Seattle, WA",5,11,110280,173023,4.0,11/27/2025,"MongoDB, React, TensorFlow",2,0,"Stock Options, Remote Work Stipend",11
+Frontend Developer,InnovateLab,"Seattle, WA",5,11,95592,185558,2.0,11/27/2025,"Git, MongoDB, Go, Agile, React, Ruby, Machine Learning",0,0,"Dental, Vision, Annual Bonus",11
+Project Manager,AI Solutions,"Toronto, Canada",0,11,98217,182780,3.0,11/27/2025,"TensorFlow, Git, Machine Learning, Python",5,1,"Health Insurance, 401(k), Unlimited PTO",11
+Machine Learning Engineer,AI Solutions,"New York, NY",5,11,98780,181433,2.0,11/27/2025,"SQL, AWS, REST APIs, Kubernetes, Machine Learning",4,3,"Stock Options, Remote Work Stipend",11
+Marketing/Sales Manager (m/w/d),HHL Leipzig Graduate School of Management,Leipzig,6,3,100000,180000,4.0,1764187339,Unknown,0,1,"Dental, Vision, Annual Bonus",3
+SEO Account Manager:in (m/w/d),Corominas Consulting GmbH,Fürth,9,7,100000,180000,4.0,1764176523,Unknown,3,0,"Dental, Vision, Annual Bonus",7
+Talent Acquisition Manager:in,Skalar,Munich,10,6,100000,180000,2.0,1764178295,Unknown,2,3,"Stock Options, Remote Work Stipend",6
+Account Manager,Paymentology,Berlin,1,7,100000,180000,7.0,1764193329,Unknown,5,2,"Dental, Vision, Annual Bonus",7
+Technical Account Manager - DACH,SolarEdge,Munich,2,7,100000,180000,5.0,1764193329,Unknown,3,1,"Health Insurance, 401(k), Unlimited PTO",7
+Technical Account Manager - DACH,SolarEdge,Munich,2,7,100000,180000,5.0,1764214929,Unknown,5,3,"Dental, Vision, Annual Bonus",7
+Strategic Procurement Manager (m/w/d),1KOMMA5˚,Hamburg,9,10,100000,180000,4.0,1764176516,Unknown,1,1,"Stock Options, Remote Work Stipend",10
+Marketplace & E-Commerce Manager (m/w/d),fleeky GmbH,Hamburg,9,3,100000,180000,4.0,1764180110,Unknown,3,3,"Stock Options, Remote Work Stipend",3
+Account Manager,Paymentology,Berlin,1,7,100000,180000,7.0,1764182529,Unknown,0,0,"Health Insurance, 401(k), Unlimited PTO",7
+Account Manager,Paymentology,Berlin,1,7,100000,180000,7.0,1764214929,Unknown,5,3,"Stock Options, Remote Work Stipend",7
+Social Media & Community Manager:in (m/w/d),Bearpaw GmbH,Bamberg,9,9,100000,180000,4.0,1764207108,Unknown,0,0,"Dental, Vision, Annual Bonus",9
+Regional Restaurant Marketing Manager (North and East),Wolt - English,"Hamburg, Hamburg, Germany",6,12,100000,180000,4.0,1764229512,Unknown,2,0,"Dental, Vision, Annual Bonus",12
+Project Manager,WebDynamics,Remote,2,11,95141,182407,4.0,11/27/2025,"Python, Java, TensorFlow, Git, Go, CI/CD, JavaScript",4,0,"Health Insurance, 401(k), Unlimited PTO",11
+QA Engineer,CodeFactory,"New York, NY",2,11,100203,174792,3.0,11/27/2025,"Python, MongoDB, Machine Learning, Node.js, JavaScript, Ruby",0,0,"Health Insurance, 401(k), Unlimited PTO",11
+QA Engineer,InnovateLab,"Seattle, WA",2,11,94838,179568,5.0,11/27/2025,"Git, TypeScript, Go",4,1,"Dental, Vision, Annual Bonus",11
+Security Engineer,StartupXYZ,"New York, NY",0,11,98214,176117,2.0,11/27/2025,"Git, Ruby, Machine Learning, Kubernetes, Agile, SQL",2,1,"Dental, Vision, Annual Bonus",11
+Product Manager,CodeFactory,"Denver, CO",0,11,97454,171881,4.0,11/27/2025,"Machine Learning, Git, REST APIs, Node.js",1,2,"Stock Options, Remote Work Stipend",11
+Technical Lead,DigitalWorks,"Boston, MA",0,11,98508,156486,8.0,11/27/2025,"Agile, Go, Node.js",4,0,"Dental, Vision, Annual Bonus",11
+Technical Lead,DataInc,"Denver, CO",4,11,87016,161933,8.0,11/27/2025,"Java, Go, JavaScript, Python, Agile",3,2,"Dental, Vision, Annual Bonus",11
+Technical Lead,StartupXYZ,"Chicago, IL",5,11,95342,151737,7.0,11/27/2025,"TensorFlow, Agile, JavaScript, Ruby, Docker, Node.js, Git",5,4,"Dental, Vision, Annual Bonus",11
+Technical Lead,CodeFactory,"Toronto, Canada",0,11,94578,151875,9.0,11/27/2025,"Ruby, JavaScript, TensorFlow, Docker, TypeScript, React, CI/CD",2,3,"Stock Options, Remote Work Stipend",11
+Software Engineer,DataInc,"Chicago, IL",5,11,88855,154571,5.0,11/27/2025,"Ruby, SQL, MongoDB",1,1,"Stock Options, Remote Work Stipend",11
+Technical Lead,CodeFactory,"Austin, TX",2,11,90287,150531,8.0,11/27/2025,"SQL, CI/CD, Go, Java",3,4,"Stock Options, Remote Work Stipend",11
+Technical Lead,TechCorp,"Toronto, Canada",5,11,98084,141986,7.0,11/27/2025,"Python, JavaScript, Git, Docker, Java, Node.js, Ruby",3,0,"Dental, Vision, Annual Bonus",11
+Senior Finanzbuchhalter:in (m/w/d),advacc  advanced accounting GmbH,Berlin,6,7,90000,150000,4.0,1764194491,Unknown,0,2,"Stock Options, Remote Work Stipend",7
+"Analytics Lead, Operations",SumUp,"Berlin, Berlin, Germany",6,12,90000,150000,4.0,1764193513,Unknown,1,4,"Health Insurance, 401(k), Unlimited PTO",12
+DevOps Engineer,AI Solutions,Remote,4,11,85048,154593,3.0,11/27/2025,"TypeScript, CI/CD, Git",3,0,"Dental, Vision, Annual Bonus",11
+QA Engineer,WebDynamics,"Chicago, IL",0,11,84367,154954,2.0,11/27/2025,"JavaScript, Python, Docker, REST APIs",4,0,"Health Insurance, 401(k), Unlimited PTO",11
+Data Scientist,StartupXYZ,"Austin, TX",4,11,85820,152915,2.0,11/27/2025,"Java, REST APIs, Git, AWS, Node.js, Machine Learning",1,2,"Dental, Vision, Annual Bonus",11
+Full Stack Developer,EnterpriseHub,"Atlanta, GA",5,11,89996,148405,4.0,11/27/2025,"Kubernetes, REST APIs, Git, Java, MongoDB, CI/CD",1,4,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,AI Solutions,"Austin, TX",5,11,88628,149577,4.0,11/27/2025,"Ruby, Docker, Agile, Python, TensorFlow",2,0,"Dental, Vision, Annual Bonus",11
+Full Stack Developer,TechCorp,"Toronto, Canada",5,11,83894,154229,2.0,11/27/2025,"AWS, Node.js, TensorFlow, Ruby",1,3,"Health Insurance, 401(k), Unlimited PTO",11
+Solutions Architect,WebDynamics,"Chicago, IL",4,11,86172,151938,3.0,11/27/2025,"Python, Node.js, MongoDB, SQL, REST APIs",3,3,"Health Insurance, 401(k), Unlimited PTO",11
+Data Scientist,DataInc,Remote,2,11,89618,148172,2.0,11/27/2025,"Docker, Python, REST APIs, Node.js, Java",2,4,"Stock Options, Remote Work Stipend",11
+Technical Lead,WebDynamics,"Austin, TX",5,11,94029,143622,6.0,11/27/2025,"Python, JavaScript, Git, Machine Learning, Go, Node.js, CI/CD",1,3,"Stock Options, Remote Work Stipend",11
+Solutions Architect,CodeFactory,"Denver, CO",4,11,87970,149586,4.0,11/27/2025,"Agile, TypeScript, Docker, Git, Java",0,4,"Dental, Vision, Annual Bonus",11
+QA Engineer,WebDynamics,"Boston, MA",4,11,88400,149067,4.0,11/27/2025,"Machine Learning, AWS, Docker, Ruby, Kubernetes",1,0,"Stock Options, Remote Work Stipend",11
+Frontend Developer,DataInc,"Atlanta, GA",4,11,86006,151265,2.0,11/27/2025,"Git, TypeScript, Docker, Go",2,0,"Health Insurance, 401(k), Unlimited PTO",11
+Technical Lead,TechCorp,"Atlanta, GA",0,11,81347,154512,6.0,11/27/2025,"React, Kubernetes, Docker",0,1,"Dental, Vision, Annual Bonus",11
+Full Stack Developer,CloudSystems,"Austin, TX",0,11,89373,144216,3.0,11/27/2025,"TypeScript, SQL, Node.js, Agile, Git, REST APIs, Machine Learning",5,3,"Stock Options, Remote Work Stipend",11
+DevOps Engineer,AI Solutions,Remote,0,11,88680,144458,3.0,11/27/2025,"Ruby, Python, AWS, Node.js, SQL, Git",1,0,"Dental, Vision, Annual Bonus",11
+Solutions Architect,WebDynamics,"Austin, TX",2,11,83262,148613,3.0,11/27/2025,"Go, React, TensorFlow, Ruby, Java, Agile, TypeScript",3,1,"Health Insurance, 401(k), Unlimited PTO",11
+Software Engineer,StartupXYZ,"Toronto, Canada",5,11,89594,142259,3.0,11/27/2025,"Agile, Java, Git, Docker",2,3,"Dental, Vision, Annual Bonus",11
+Security Engineer,InnovateLab,"Berlin, Germany",5,11,88820,142920,2.0,11/27/2025,"Agile, Go, Docker, CI/CD",3,1,"Dental, Vision, Annual Bonus",11
+QA Engineer,DigitalWorks,"Boston, MA",0,11,79139,151839,5.0,11/27/2025,"TypeScript, React, REST APIs",0,0,"Stock Options, Remote Work Stipend",11
+Machine Learning Engineer,WebDynamics,"Berlin, Germany",5,11,88302,142198,5.0,11/27/2025,"Java, Kubernetes, TypeScript, Ruby",0,2,"Stock Options, Remote Work Stipend",11
+QA Engineer,CloudSystems,"Toronto, Canada",5,11,89744,140745,2.0,11/27/2025,"TensorFlow, Python, REST APIs",2,1,"Stock Options, Remote Work Stipend",11
+UX Designer,DataInc,"New York, NY",4,11,84041,144503,2.0,11/27/2025,"Kubernetes, AWS, Agile, Python",4,3,"Dental, Vision, Annual Bonus",11
+Technical Lead,AI Solutions,"Boston, MA",2,11,86121,141827,10.0,11/27/2025,"React, Machine Learning, Go, SQL",0,0,"Dental, Vision, Annual Bonus",11
+Data Scientist,TechCorp,"Denver, CO",2,11,88708,139205,4.0,11/27/2025,"Python, Git, Agile, REST APIs, React, SQL, MongoDB",2,1,"Health Insurance, 401(k), Unlimited PTO",11
+Security Engineer,EnterpriseHub,"Chicago, IL",5,11,78178,148687,4.0,11/27/2025,"TypeScript, CI/CD, Python, Docker, Go, Ruby, React",4,3,"Health Insurance, 401(k), Unlimited PTO",11
+Junior Developer,DigitalWorks,"London, UK",4,11,91423,134486,2.0,11/27/2025,"Go, Python, CI/CD",0,3,"Health Insurance, 401(k), Unlimited PTO",11
+Backend Developer,CodeFactory,"Atlanta, GA",0,11,73996,150993,3.0,11/27/2025,"Docker, REST APIs, AWS, Java, Python, TypeScript",3,2,"Stock Options, Remote Work Stipend",11
+Full Stack Developer,EnterpriseHub,Remote,5,11,79809,144949,4.0,11/27/2025,"Go, Docker, Machine Learning, Python, Kubernetes, React, AWS",4,0,"Health Insurance, 401(k), Unlimited PTO",11
+Software Engineer,StartupXYZ,"Austin, TX",2,11,86256,138322,3.0,11/27/2025,"AWS, Machine Learning, Docker, JavaScript, TypeScript, Java, Node.js",3,2,"Health Insurance, 401(k), Unlimited PTO",11
+Machine Learning Engineer,AI Solutions,"Austin, TX",4,11,89865,134690,3.0,11/27/2025,"Python, TensorFlow, MongoDB, AWS, Go, JavaScript, TypeScript",4,0,"Health Insurance, 401(k), Unlimited PTO",11
+Data Scientist,CloudSystems,"Austin, TX",4,11,74350,150171,5.0,11/27/2025,"MongoDB, Node.js, REST APIs",1,2,"Health Insurance, 401(k), Unlimited PTO",11
+Frontend Developer,AI Solutions,"Boston, MA",0,11,76754,147738,2.0,11/27/2025,"Node.js, TypeScript, Machine Learning, Python, Go, Agile, Ruby",2,1,"Dental, Vision, Annual Bonus",11
+System Administrator,DataInc,"London, UK",4,11,86676,137346,2.0,11/27/2025,"MongoDB, Machine Learning, SQL, Ruby, JavaScript, Go, Kubernetes",0,3,"Stock Options, Remote Work Stipend",11
+Backend Developer,InnovateLab,"Austin, TX",5,11,71897,152018,2.0,11/27/2025,"Ruby, JavaScript, Agile, SQL, CI/CD",3,1,"Health Insurance, 401(k), Unlimited PTO",11
+Full Stack Developer,InnovateLab,"Boston, MA",4,11,75303,148537,4.0,11/27/2025,"Kubernetes, Docker, Node.js, Git",0,4,"Stock Options, Remote Work Stipend",11
+Junior Developer,CodeFactory,"Seattle, WA",0,11,88329,135378,0.0,11/27/2025,"SQL, Machine Learning, TypeScript, JavaScript, CI/CD, Docker",5,0,"Health Insurance, 401(k), Unlimited PTO",11
+Software Engineer,DigitalWorks,Remote,4,11,72899,150681,4.0,11/27/2025,"Node.js, SQL, Docker, Kubernetes, JavaScript",3,1,"Dental, Vision, Annual Bonus",11
+DevOps Engineer,InnovateLab,"Atlanta, GA",0,11,72611,150517,3.0,11/27/2025,"Git, Ruby, Go, Machine Learning, MongoDB",5,2,"Stock Options, Remote Work Stipend",11
+Full Stack Developer,EnterpriseHub,"Boston, MA",4,11,81791,141013,3.0,11/27/2025,"TensorFlow, REST APIs, Git, Agile",3,0,"Dental, Vision, Annual Bonus",11
+Software Engineer,TechCorp,"Toronto, Canada",5,11,73214,149493,3.0,11/27/2025,"Node.js, CI/CD, TypeScript, Kubernetes, MongoDB",2,1,"Stock Options, Remote Work Stipend",11
+Business Analyst,CloudSystems,"San Francisco, CA",4,11,79929,141936,3.0,11/27/2025,"SQL, Docker, AWS, Kubernetes, Python",0,0,"Health Insurance, 401(k), Unlimited PTO",11
+System Administrator,WebDynamics,"London, UK",4,11,79215,141984,2.0,11/27/2025,"Agile, Node.js, React, REST APIs",1,1,"Stock Options, Remote Work Stipend",11
+Machine Learning Engineer,AI Solutions,"Toronto, Canada",2,11,79372,141777,3.0,11/27/2025,"AWS, Go, Git, React",3,2,"Dental, Vision, Annual Bonus",11
+Frontend Developer,InnovateLab,Remote,2,11,87625,132532,5.0,11/27/2025,"Machine Learning, Python, Docker, Git, Node.js",4,3,"Dental, Vision, Annual Bonus",11
+UX Designer,TechCorp,"London, UK",2,11,80235,139878,5.0,11/27/2025,"Docker, TypeScript, REST APIs, Kubernetes, TensorFlow, Ruby, React",2,3,"Health Insurance, 401(k), Unlimited PTO",11
+Junior Developer,WebDynamics,"San Francisco, CA",2,11,75038,145045,0.0,11/27/2025,"JavaScript, Kubernetes, REST APIs, Python, AWS, TensorFlow",3,1,"Dental, Vision, Annual Bonus",11
+C#/.NET Developer (m/f/d),Rahantech GmbH,Frankfurt,11,10,80000,140000,4.0,1764176524,Unknown,1,0,"Dental, Vision, Annual Bonus",10
+Full Stack Engineer (m/w/d),Justhome GmbH,Berlin,9,10,80000,140000,4.0,1764183695,Unknown,4,2,"Health Insurance, 401(k), Unlimited PTO",10
+Forward Deployed Engineer (m/f/d),Elucidate GmbH,Berlin,6,10,80000,140000,4.0,1764203508,Unknown,1,2,"Dental, Vision, Annual Bonus",10
+Solutions Architect,DigitalWorks,"Austin, TX",0,11,79969,139758,2.0,11/27/2025,"MongoDB, TypeScript, Machine Learning, Ruby, Python, Agile, TensorFlow",2,2,"Stock Options, Remote Work Stipend",11
+Security Engineer,CodeFactory,"Austin, TX",2,11,83062,136568,3.0,11/27/2025,"Python, React, CI/CD",0,2,"Health Insurance, 401(k), Unlimited PTO",11
+Solutions Architect,TechCorp,"Atlanta, GA",2,11,74245,145021,2.0,11/27/2025,"CI/CD, Machine Learning, Docker, TypeScript",1,4,"Dental, Vision, Annual Bonus",11
+Solutions Architect,CloudSystems,"Boston, MA",2,11,87002,132231,3.0,11/27/2025,"AWS, CI/CD, Python",5,4,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,EnterpriseHub,"Berlin, Germany",5,11,86275,132888,4.0,11/27/2025,"Kubernetes, TensorFlow, JavaScript, Git, React, Python, Go",2,4,"Health Insurance, 401(k), Unlimited PTO",11
+Security Engineer,TechCorp,"Atlanta, GA",2,11,85072,132469,5.0,11/27/2025,"REST APIs, React, Ruby, Python, Git",1,4,"Health Insurance, 401(k), Unlimited PTO",11
+Machine Learning Engineer,DataInc,"Berlin, Germany",0,11,77143,139717,3.0,11/27/2025,"Machine Learning, React, REST APIs, CI/CD, Go, Docker",2,4,"Dental, Vision, Annual Bonus",11
+Backend Developer,WebDynamics,Remote,0,11,76412,139674,3.0,11/27/2025,"CI/CD, Agile, SQL, TensorFlow, Docker",5,0,"Stock Options, Remote Work Stipend",11
+Software Engineer,WebDynamics,"Berlin, Germany",0,11,78733,137099,3.0,11/27/2025,"AWS, Git, Ruby, TensorFlow, Agile",0,1,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,CloudSystems,"Boston, MA",4,11,81416,134304,2.0,11/27/2025,"CI/CD, Go, Node.js, Ruby, REST APIs",4,4,"Health Insurance, 401(k), Unlimited PTO",11
+Frontend Developer,CloudSystems,"Boston, MA",0,11,75229,140057,2.0,11/27/2025,"Java, React, Agile, Docker, Python, Machine Learning",0,0,"Stock Options, Remote Work Stipend",11
+Machine Learning Engineer,StartupXYZ,Remote,2,11,81209,133662,3.0,11/27/2025,"Machine Learning, Go, Git, Docker, REST APIs, CI/CD",2,2,"Stock Options, Remote Work Stipend",11
+Solutions Architect,TechCorp,"Austin, TX",4,11,81682,133112,5.0,11/27/2025,"Ruby, Python, React, Java, TensorFlow, JavaScript, REST APIs",1,3,"Dental, Vision, Annual Bonus",11
+Solutions Architect,CodeFactory,"Atlanta, GA",4,11,83140,131579,3.0,11/27/2025,"Node.js, MongoDB, Go, Agile, AWS, TypeScript, Machine Learning",5,0,"Dental, Vision, Annual Bonus",11
+Software Engineer,EnterpriseHub,"Toronto, Canada",4,11,78059,136317,4.0,11/27/2025,"CI/CD, Python, Kubernetes",5,1,"Stock Options, Remote Work Stipend",11
+Data Scientist,EnterpriseHub,"Austin, TX",4,11,82317,131764,5.0,11/27/2025,"REST APIs, AWS, SQL",3,2,"Dental, Vision, Annual Bonus",11
+Machine Learning Engineer,CloudSystems,"Boston, MA",5,11,73064,140990,2.0,11/27/2025,"React, Node.js, Docker, Python, Ruby",0,3,"Health Insurance, 401(k), Unlimited PTO",11
+Software Engineer,CloudSystems,"Boston, MA",5,11,74824,138525,5.0,11/27/2025,"TensorFlow, Machine Learning, Node.js, JavaScript, Agile, TypeScript",2,4,"Health Insurance, 401(k), Unlimited PTO",11
+Solutions Architect,DigitalWorks,"Denver, CO",4,11,76836,135463,5.0,11/27/2025,"Go, Agile, Python, Docker, CI/CD, React, TensorFlow",0,2,"Stock Options, Remote Work Stipend",11
+DevOps Engineer,InnovateLab,Remote,4,11,71916,140205,3.0,11/27/2025,"Machine Learning, Python, TypeScript, Kubernetes, REST APIs, Ruby",2,0,"Dental, Vision, Annual Bonus",11
+Frontend Developer,StartupXYZ,"Toronto, Canada",4,11,72650,138650,4.0,11/27/2025,"TypeScript, React, Agile, SQL, Git, Go, MongoDB",0,2,"Health Insurance, 401(k), Unlimited PTO",11
+DevOps Engineer,StartupXYZ,"Boston, MA",2,11,75901,135037,4.0,11/27/2025,"Ruby, Go, MongoDB, TypeScript, Machine Learning",3,1,"Dental, Vision, Annual Bonus",11
+DevOps Engineer,StartupXYZ,"Berlin, Germany",2,11,71538,139212,4.0,11/27/2025,"Agile, Docker, React, Go, SQL, Kubernetes, CI/CD",1,3,"Dental, Vision, Annual Bonus",11
+System Administrator,WebDynamics,"Seattle, WA",2,11,84186,125685,2.0,11/27/2025,"SQL, Kubernetes, Git, Go, Ruby, Agile",4,2,"Dental, Vision, Annual Bonus",11
+QA Engineer,EnterpriseHub,"Chicago, IL",0,11,70109,138893,4.0,11/27/2025,"Go, Agile, TypeScript, CI/CD, TensorFlow, Ruby, Java",1,1,"Stock Options, Remote Work Stipend",11
+Software Engineer,AI Solutions,"Boston, MA",5,11,74316,134145,2.0,11/27/2025,"Agile, Kubernetes, Machine Learning",4,1,"Health Insurance, 401(k), Unlimited PTO",11
+Solutions Architect,TechCorp,"Chicago, IL",5,11,71875,134585,3.0,11/27/2025,"Kubernetes, Python, Machine Learning",0,4,"Dental, Vision, Annual Bonus",11
+Full Stack Developer,DataInc,"Boston, MA",4,11,76018,130316,5.0,11/27/2025,"SQL, Go, TypeScript, CI/CD, Node.js, Java",5,3,"Stock Options, Remote Work Stipend",11
+Security Engineer,TechCorp,"Austin, TX",0,11,71872,134040,2.0,11/27/2025,"Docker, Agile, Ruby, SQL, Machine Learning, TensorFlow",0,4,"Stock Options, Remote Work Stipend",11
+Business Analyst,CodeFactory,"New York, NY",5,11,82129,122656,4.0,11/27/2025,"Machine Learning, Node.js, Docker, CI/CD",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Junior Developer,DataInc,"Chicago, IL",0,11,73663,123800,1.0,11/27/2025,"Agile, Java, AWS, Git, Machine Learning, Ruby, Docker",4,4,"Dental, Vision, Annual Bonus",11
+Business Analyst,CodeFactory,"New York, NY",0,11,69993,124119,3.0,11/27/2025,"Agile, Go, CI/CD",3,2,"Stock Options, Remote Work Stipend",11
+Junior Developer,DigitalWorks,"Toronto, Canada",0,11,70717,121078,0.0,11/27/2025,"Git, MongoDB, REST APIs, Agile, Go, CI/CD, Python",1,1,"Health Insurance, 401(k), Unlimited PTO",11
+Junior Developer,AI Solutions,"Denver, CO",2,11,71565,119090,1.0,11/27/2025,"Ruby, CI/CD, AWS, Node.js, Git, SQL",2,0,"Stock Options, Remote Work Stipend",11
+Business Analyst,DigitalWorks,"Denver, CO",5,11,65168,114551,4.0,11/27/2025,"Docker, TensorFlow, React, Agile, Python, SQL, CI/CD",3,1,"Health Insurance, 401(k), Unlimited PTO",11
+System Administrator,WebDynamics,"Denver, CO",2,11,65403,112418,5.0,11/27/2025,"React, Agile, Python, Docker, JavaScript, Kubernetes",1,0,"Stock Options, Remote Work Stipend",11
+Junior Developer,DataInc,"Austin, TX",0,11,57074,119803,2.0,11/27/2025,"MongoDB, Python, TypeScript, React, Node.js",3,1,"Stock Options, Remote Work Stipend",11
+Junior Developer,AI Solutions,"Boston, MA",4,11,61463,114523,1.0,11/27/2025,"MongoDB, Go, CI/CD, React, Java, Kubernetes, Git",0,2,"Stock Options, Remote Work Stipend",11
+UX Designer,TechCorp,"Boston, MA",5,11,66215,105651,3.0,11/27/2025,"Agile, TensorFlow, Ruby, JavaScript, Docker",3,3,"Dental, Vision, Annual Bonus",11
+System Administrator,CodeFactory,"Chicago, IL",5,11,64421,107131,3.0,11/27/2025,"Node.js, React, REST APIs, Kubernetes",3,2,"Dental, Vision, Annual Bonus",11
+System Administrator,EnterpriseHub,"Boston, MA",5,11,69504,101397,3.0,11/27/2025,"Python, Ruby, Machine Learning, SQL, Docker",0,0,"Stock Options, Remote Work Stipend",11
+System Administrator,TechCorp,"Austin, TX",0,11,63238,103813,2.0,11/27/2025,"AWS, React, Agile, TypeScript",1,0,"Dental, Vision, Annual Bonus",11
+Business Analyst,WebDynamics,"Austin, TX",0,11,59839,106042,4.0,11/27/2025,"TypeScript, Git, Go",2,4,"Stock Options, Remote Work Stipend",11
+Data Analyst,EnterpriseHub,"Austin, TX",2,11,60240,104773,5.0,11/27/2025,"Docker, AWS, MongoDB, Kubernetes, JavaScript",3,4,"Stock Options, Remote Work Stipend",11
+System Administrator,CodeFactory,"Berlin, Germany",5,11,65099,99882,5.0,11/27/2025,"REST APIs, AWS, React",2,1,"Dental, Vision, Annual Bonus",11
+UX Designer,StartupXYZ,"Denver, CO",2,11,62677,102299,4.0,11/27/2025,"Ruby, React, JavaScript, TypeScript, SQL, AWS",3,1,"Dental, Vision, Annual Bonus",11
+System Administrator,DigitalWorks,"Chicago, IL",5,11,56323,108363,4.0,11/27/2025,"Node.js, React, Machine Learning, CI/CD, Agile, TypeScript, Java",1,4,"Dental, Vision, Annual Bonus",11
+Business Analyst,CloudSystems,"Austin, TX",4,11,61751,102243,2.0,11/27/2025,"AWS, JavaScript, MongoDB, TensorFlow, Machine Learning, Ruby, Agile",5,3,"Stock Options, Remote Work Stipend",11
+Business Analyst,TechCorp,"Atlanta, GA",5,11,69329,91860,3.0,11/27/2025,"Ruby, Node.js, Git, TensorFlow, CI/CD",5,2,"Stock Options, Remote Work Stipend",11
+Business Analyst,EnterpriseHub,"Denver, CO",5,11,60548,99605,2.0,11/27/2025,"MongoDB, Machine Learning, JavaScript, AWS, Node.js, Python",4,0,"Stock Options, Remote Work Stipend",11
+Werkstudent:in Performance Marketing / PPC (Meta Ads & Google Ads),Corominas Consulting GmbH,Fürth,7,7,60000,100000,4.0,1764176522,Unknown,5,3,"Dental, Vision, Annual Bonus",7
+** SAP Consultant - Schwerpunkt Security-Beratung **,OREXES GmbH,Fulda,6,8,60000,100000,4.0,1764203507,Unknown,5,0,"Dental, Vision, Annual Bonus",8
+Praktikum Social Media Content,onest.,Konstanz,3,9,60000,100000,4.0,1764183696,Unknown,5,0,"Dental, Vision, Annual Bonus",9
+On-Site Support Specialist (m/w/d) - 1389,ITconfig/all GmbH,Hanover,8,2,60000,100000,4.0,1764176522,Unknown,5,0,"Dental, Vision, Annual Bonus",2
+Werkstudent Standortanalyse & PPS-Optimierung Außenwerbung (m/w/d) (Hybrid · datenbasiert · regelmäßige Feedbackmeetings im Büro),SCHWARZ-Außenwerbung GmbH,Konstanz,7,4,60000,100000,4.0,1764176521,Unknown,1,1,"Stock Options, Remote Work Stipend",4
+Sachbearbeiter (m/w/d) Abrechnung/Faktura Schadenmanagement als Elternzeitvertretung (befristet),Fahrzeug-Werke LUEG AG,Essen,6,0,60000,100000,4.0,1764228711,Unknown,0,0,"Dental, Vision, Annual Bonus",0
+"Content Producer, mit Fokus auf Video (m/w/d)",SmartMakers GmbH,Karlsruhe,9,3,60000,100000,4.0,1764228711,Unknown,3,1,"Stock Options, Remote Work Stipend",3
+Fachkraft für Lebensmitteltechnik (Mitarbeiter im Prozessbereich) (m/w/d),Flora Food Group,"Kleve, North Rhine-Westphalia, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,4,"Health Insurance, 401(k), Unlimited PTO",12
+Projektingenieur Wasserver- und Entsorgung (m/w/d) mit Führungsverantwortung in München,Wilhelm Unternehmensberatung,Munich,6,5,60000,100000,4.0,1764190891,Unknown,4,0,"Stock Options, Remote Work Stipend",5
+"Let's connect, Open Application",Pulse Advertising GmbH,Gössenheim,11,3,60000,100000,4.0,1764176517,Unknown,4,4,"Dental, Vision, Annual Bonus",3
+Scooter Mechanic,Bolt Technology,"Kassel, Hesse, Germany",6,12,60000,100000,4.0,1764193513,Unknown,3,0,"Stock Options, Remote Work Stipend",12
+Scooter Mechanic,Bolt Technology,"Bielefeld, North Rhine-Westphalia, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,1,"Health Insurance, 401(k), Unlimited PTO",12
+Scooter Mechanic,Bolt Technology,"Nuremberg, Bavaria, Germany",6,12,60000,100000,4.0,1764193513,Unknown,5,3,"Stock Options, Remote Work Stipend",12
+Werkstudent Webentwicklung (m/w/d),Die Gruppe Werbeagentur GmbH,Leinfelden-Echterdingen,7,3,60000,100000,4.0,1764190892,Unknown,4,0,"Stock Options, Remote Work Stipend",3
+Post-Onboarding Success Specialist,Wolt - English,"Hannoversche Straße, Lower Saxony, Germany",6,12,60000,100000,4.0,1764229512,Unknown,1,2,"Health Insurance, 401(k), Unlimited PTO",12
+Scooter Mechanic,Bolt Technology,"Augsburg, Bavaria, Germany",6,12,60000,100000,4.0,1764193513,Unknown,0,1,"Dental, Vision, Annual Bonus",12
+Scooter Mechanic,Bolt Technology,"Munich, Bavaria, Germany",6,12,60000,100000,4.0,1764193513,Unknown,1,0,"Health Insurance, 401(k), Unlimited PTO",12
+Scooter Mechanic,Bolt Technology,"Münster, North Rhine-Westphalia, Germany",6,12,60000,100000,4.0,1764193513,Unknown,5,0,"Dental, Vision, Annual Bonus",12
+Scooter Mechanic,Bolt Technology,"Stuttgart, Baden-Württemberg, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,4,"Dental, Vision, Annual Bonus",12
+Fleet Operations Driver,Bolt Technology,"Augsburg, Bavaria, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,2,"Dental, Vision, Annual Bonus",12
+Strategic HR Business Partner (f/m/d),IONOS SE,Berlin,6,1,60000,100000,4.0,1764201689,Unknown,4,2,"Dental, Vision, Annual Bonus",1
+Scooter Mechanic,Bolt Technology,"Karlsruhe, Baden-Württemberg, Germany",6,12,60000,100000,4.0,1764193513,Unknown,3,1,"Health Insurance, 401(k), Unlimited PTO",12
+Scooter Mechanic,Bolt Technology,"Frankfurt, Hesse, Germany",6,12,60000,100000,4.0,1764193513,Unknown,0,1,"Dental, Vision, Annual Bonus",12
+Scooter Mechanic,Bolt Technology,"Mannheim, Baden-Württemberg, Germany",6,12,60000,100000,4.0,1764193513,Unknown,3,0,"Stock Options, Remote Work Stipend",12
+Scooter Mechanic,Bolt Technology,"Berlin, Berlin, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,2,"Health Insurance, 401(k), Unlimited PTO",12
+Fleet Operations Driver,Bolt Technology,"Wolfsburg, Lower Saxony, Germany",6,12,60000,100000,4.0,1764193513,Unknown,2,1,"Stock Options, Remote Work Stipend",12
+Fleet Operations Driver,Bolt Technology,"Bremen, Bremen, Germany",6,12,60000,100000,4.0,1764193513,Unknown,5,1,"Dental, Vision, Annual Bonus",12
+Data Analyst,EnterpriseHub,"Chicago, IL",0,11,50892,107918,3.0,11/27/2025,"Kubernetes, Node.js, Java, SQL, Go, React",4,1,"Dental, Vision, Annual Bonus",11
+Business Analyst,InnovateLab,Remote,2,11,63339,94476,3.0,11/27/2025,"REST APIs, Kubernetes, MongoDB",4,1,"Health Insurance, 401(k), Unlimited PTO",11
+UX Designer,WebDynamics,Remote,2,11,65938,91253,2.0,11/27/2025,"Java, Docker, Machine Learning",0,3,"Dental, Vision, Annual Bonus",11
+UX Designer,TechCorp,"Chicago, IL",0,11,53114,103673,5.0,11/27/2025,"SQL, MongoDB, Ruby, AWS",1,3,"Dental, Vision, Annual Bonus",11
+Data Analyst,StartupXYZ,"Toronto, Canada",2,11,52720,103309,3.0,11/27/2025,"SQL, Go, JavaScript, Machine Learning, REST APIs",5,3,"Dental, Vision, Annual Bonus",11
+UX Designer,TechCorp,"Atlanta, GA",0,11,55647,99793,4.0,11/27/2025,"AWS, JavaScript, Machine Learning, REST APIs, Python, Git, Go",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+Data Analyst,StartupXYZ,"Denver, CO",0,11,53490,100804,3.0,11/27/2025,"JavaScript, Kubernetes, TypeScript, Python, TensorFlow, Ruby, Git",0,4,"Stock Options, Remote Work Stipend",11
+UX Designer,StartupXYZ,"Denver, CO",4,11,55151,98695,2.0,11/27/2025,"Git, Python, AWS, React",4,1,"Dental, Vision, Annual Bonus",11
+Data Analyst,InnovateLab,"Austin, TX",4,11,51888,91798,3.0,11/27/2025,"Python, TypeScript, TensorFlow, Ruby",5,0,"Stock Options, Remote Work Stipend",11
+Business Analyst,DigitalWorks,"Toronto, Canada",4,11,52419,90437,2.0,11/27/2025,"Python, CI/CD, Machine Learning, SQL",3,0,"Health Insurance, 401(k), Unlimited PTO",11
+(Junior) Testautomatisierer (m/w/d) #LowCode,Greenfield Technology AG,Düsseldorf,6,7,45000,70000,4.0,1764203502,Unknown,3,4,"Stock Options, Remote Work Stipend",7
+(Junior) Media Buyer Influencer Marketing (m/w/d),benuta GmbH,Cologne,0,3,45000,70000,4.0,1764178292,Unknown,1,1,"Stock Options, Remote Work Stipend",3
+(Junior) Softwareentwickler (m/w/d) #LowCode,Greenfield Technology AG,Düsseldorf,6,7,45000,70000,4.0,1764203503,Unknown,0,4,"Stock Options, Remote Work Stipend",7
